@@ -141,3 +141,18 @@ byId('add').onsubmit=e=>{
   nodes.at(-1)?.scrollIntoView({block:'nearest'});
 };
 reset();
+
+// Count one visible load of the hosted portfolio. No demo text or visitor ID.
+if (location.origin === 'https://zhangjinyi-jenny.github.io' &&
+    /^\/mimi-checklist\/(index\.html)?$/.test(location.pathname)) {
+  const countView = () => {
+    if (document.visibilityState !== 'visible') return;
+    document.removeEventListener('visibilitychange', countView);
+    fetch('https://mimi-checklist-insights.purposefularbor7.chatgpt.site/v1/visit', {
+      method: 'POST', body: 'portfolio', credentials: 'omit',
+      referrerPolicy: 'no-referrer', keepalive: true
+    }).catch(() => {});
+  };
+  document.addEventListener('visibilitychange', countView);
+  countView();
+}

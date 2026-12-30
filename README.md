@@ -17,10 +17,10 @@
 <!-- downloads -->
 | 电脑系统 | 安装包 |
 | --- | --- |
-| macOS 14 及以上 · Apple 芯片 | [下载 Mac 版 2.6.1（DMG）](https://github.com/ZhangJinyi-jenny/mimi-checklist/releases/download/mac-2.6.1-win-0.2.1/MimiChecklist-macOS-arm64.dmg) |
-| Windows 10 / 11 · x64 | [下载 Windows 版 0.2.1（ZIP）](https://github.com/ZhangJinyi-jenny/mimi-checklist/releases/download/mac-2.6.1-win-0.2.1/MimiChecklist-Windows-x64.zip) |
+| macOS 14 及以上 · Apple 芯片 | [下载 Mac 版 2.6.2（DMG）](https://github.com/ZhangJinyi-jenny/mimi-checklist/releases/download/mac-2.6.2-win-0.2.2/MimiChecklist-macOS-arm64.dmg) |
+| Windows 10 / 11 · x64 | [下载 Windows 版 0.2.2（ZIP）](https://github.com/ZhangJinyi-jenny/mimi-checklist/releases/download/mac-2.6.2-win-0.2.2/MimiChecklist-Windows-x64.zip) |
 
-[所有版本](https://github.com/ZhangJinyi-jenny/mimi-checklist/releases) · [SHA-256 校验文件](https://github.com/ZhangJinyi-jenny/mimi-checklist/releases/download/mac-2.6.1-win-0.2.1/SHA256SUMS.txt) · [安装说明](https://zhangjinyi-jenny.github.io/mimi-checklist/#download)
+[所有版本](https://github.com/ZhangJinyi-jenny/mimi-checklist/releases) · [SHA-256 校验文件](https://github.com/ZhangJinyi-jenny/mimi-checklist/releases/download/mac-2.6.2-win-0.2.2/SHA256SUMS.txt) · [安装说明](https://zhangjinyi-jenny.github.io/mimi-checklist/#download)
 <!-- /downloads -->
 
 - **Mac**　打开 DMG，把喵喵清单拖入「应用程序」。测试版未经 Apple 公证。
@@ -51,12 +51,14 @@
 
 <p align="center"><img src="assets/tutorial.png" width="60%" alt="互动引导示例">　<img src="assets/card.png" width="31%" alt="隐藏任务明细的成就卡"></p>
 
-首轮内测计划记录引导完成率、首条真实待办创建率和次日、七日主动使用情况。单纯开机自启不计为主动使用。低分和未打分的具体反馈同样可以获得限定宠物。以上为验证计划，尚无可对外披露的留存或收入数据。
+桌面版在「齿轮 → 评分与反馈」预览后可直接提交，低分和未打分的具体留言同样可参加限定伙伴审核。留存统计独立选择、默认关闭。开启后，仅在新增或完成待办时按日记录平台和随机安装编号，不上传待办原文。以首次活跃为起点，观察次日和第七日回访，排除单纯开机自启。
+
+在线作品集统计可见页面加载次数，不分配访客编号。两端下载量分别取自 GitHub Releases 的安装包计数，含重复下载和验收下载。所有用户反馈与留存结果仅供开发者查看。
 
 ## 版本与范围
 
-- **macOS 2.6.1**　Swift / AppKit，支持桌面贴边、快捷记录、专注计时、工作报告和可选备忘录归档。
-- **Windows 0.2.1**　C# / WinForms / WebView2，已完成内测构建和界面模拟测试，仍待真机验证。
+- **macOS 2.6.2**　Swift / AppKit，支持桌面贴边、快捷记录、专注计时、工作报告和可选备忘录归档。
+- **Windows 0.2.2**　C# / WinForms / WebView2，已完成内测构建和界面模拟测试，仍待真机验证。
 - **网页演示**　使用独立的 HTML、CSS 和 JavaScript 模拟核心交互。刷新即重置，无需登录。所有截图使用示例数据。
 
 本仓库公开产品设计和网页演示源码，桌面测试版通过 [GitHub Releases](https://github.com/ZhangJinyi-jenny/mimi-checklist/releases) 提供下载。桌面客户端源码、用户记录和后台工具不公开。项目代码与原创角色素材保留所有权利。

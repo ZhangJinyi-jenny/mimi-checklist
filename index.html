@@ -2,7 +2,7 @@
 <html lang="zh-CN"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="喵喵清单，和桌面伙伴一起记录、安排与回顾每一天。体验跨日待办和宠物互动，了解设计背后的取舍。">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src https://mimi-checklist-insights.purposefularbor7.chatgpt.site/v1/visit; object-src 'none'; base-uri 'none'; form-action 'none'">
 <title>喵喵清单 · 桌面待办设计与交互体验</title>
 <link rel="icon" href="assets/p0.png"><link rel="stylesheet" href="style.css"><script defer src="demo.js"></script></head>
 <body>
@@ -34,19 +34,19 @@
 <section id="download" aria-labelledby="download-title">
 <div class="kicker">桌面应用　/　公开测试版</div>
 <h2 id="download-title">把伙伴带到你的桌面</h2>
-<p>按电脑系统选择安装包。已有清单请先备份，再退出旧版。</p>
+<p>按电脑系统选择安装包。已有清单请先备份，再退出旧版。<br>新版可在「齿轮 → 评分与反馈」预览并提交留言。留存统计默认关闭。</p>
 <div class="systems">
 <article>
-<div class="platform"><img src="assets/p0h.png" alt=""><h3>Mac <small data-version="mac">2.6.1</small></h3></div>
+<div class="platform"><img src="assets/p0h.png" alt=""><h3>Mac <small data-version="mac">2.6.2</small></h3></div>
 <p>Apple 芯片（M 系列） · macOS 14 及以上</p>
-<a id="mac-download" class="cta" href="https://github.com/ZhangJinyi-jenny/mimi-checklist/releases/download/mac-2.6.1-win-0.2.1/MimiChecklist-macOS-arm64.dmg">下载 Mac 版 <span>DMG ↓</span></a>
+<a id="mac-download" class="cta" href="https://github.com/ZhangJinyi-jenny/mimi-checklist/releases/download/mac-2.6.2-win-0.2.2/MimiChecklist-macOS-arm64.dmg">下载 Mac 版 <span>DMG ↓</span></a>
 <p>双击打开磁盘映像，把「喵喵清单」拖进「应用程序」，推出安装盘后再打开清单。</p>
 <strong>尚未经 Apple 公证，系统可能阻止打开。</strong>
 </article>
 <article>
-<div class="platform"><img src="assets/p4h.png" alt=""><h3>Windows <small data-version="win">0.2.1</small></h3></div>
+<div class="platform"><img src="assets/p4h.png" alt=""><h3>Windows <small data-version="win">0.2.2</small></h3></div>
 <p>Windows 10 / 11 · x64 电脑</p>
-<a id="win-download" class="cta" href="https://github.com/ZhangJinyi-jenny/mimi-checklist/releases/download/mac-2.6.1-win-0.2.1/MimiChecklist-Windows-x64.zip">下载 Windows 版 <span>ZIP ↓</span></a>
+<a id="win-download" class="cta" href="https://github.com/ZhangJinyi-jenny/mimi-checklist/releases/download/mac-2.6.2-win-0.2.2/MimiChecklist-Windows-x64.zip">下载 Windows 版 <span>ZIP ↓</span></a>
 <p>右键选择「全部提取」，在解压后的 Mimi-Windows 文件夹里双击「喵喵清单.exe」。需要 .NET Framework 4.8 和 WebView2。</p>
 <strong>尚未签名，仍待 Windows 真机验证。</strong>
 </article>
@@ -67,5 +67,11 @@
 <p>下方为桌面应用的示例数据。点击图片查看大图。</p>
 <div class="shots"><a href="assets/desktop.png"><img loading="lazy" src="assets/desktop.png" alt="Mac 主清单">Mac · 任务分组</a><a href="assets/windows.png"><img loading="lazy" src="assets/windows.png" alt="Windows 桌面应用内嵌界面">Windows · 内测界面</a><a href="assets/tutorial.png"><img loading="lazy" src="assets/tutorial.png" alt="可交互的新手练习">Mac · 互动引导</a><a href="assets/week.png"><img loading="lazy" src="assets/week.png" alt="周报专注时长">Mac · 工作报告</a></div>
 </section>
-<footer><p>喵喵清单　/　个人产品作品集</p><p>Mac <span data-version="mac">2.6.1</span>　·　Windows <span data-version="win">0.2.1</span> 测试版<br>本页是独立交互示例。输入仅在本页临时保留，请使用示例内容。</p><a href="#home">返回顶部 ↑</a></footer>
+<section class="story" id="feedback-info">
+<div class="kicker">03　/　内测与反馈</div><h2>想提建议，先看看会发出什么。</h2>
+<p>Mac 和 Windows 桌面版都可以单独打分或留言。预览后点「提交反馈」，开发者就能收到。请别在留言中填写个人信息。</p>
+<details><summary>查看评分界面与统计说明</summary><div><a href="assets/feedback.png"><img loading="lazy" src="assets/feedback.png" alt="Mac 评分与反馈，示例留言与默认关闭的统计选项"></a>
+<p><b>反馈由你决定</b><br>只预览或复制不会提交。发送内容包括随机反馈编号、系统平台、版本、类型、评分和留言。审核奖励与评分高低无关。<br><br><b>是否参与统计，单独选择</b><br>自愿开启后，新增或完成待办时，每天发送一次随机安装编号和平台，用于观察次日和第七天是否继续使用。随时可以关闭，待办内容留在本机。</p></div></details>
+</section>
+<footer><p>喵喵清单　/　个人产品作品集</p><p>Mac <span data-version="mac">2.6.2</span>　·　Windows <span data-version="win">0.2.2</span> 测试版<br>本页是独立交互示例。演示输入不上传。在线页面按次计数，不设置访客编号。</p><a href="#home">返回顶部 ↑</a></footer>
 </main></body></html>
