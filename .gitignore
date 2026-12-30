@@ -1,0 +1,6 @@
+.DS_Store
+.env*
+*.zip
+*.app
+*.dmg
+node_modules/

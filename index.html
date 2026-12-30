@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="喵喵清单，和桌面伙伴一起记录、安排与回顾每一天。体验跨日待办和宠物互动，了解设计背后的取舍。">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>喵喵清单 · 桌面待办设计与交互体验</title>
+<link rel="icon" href="assets/p0.png"><link rel="stylesheet" href="style.css"><script defer src="demo.js"></script></head>
+<body>
+<header><a class="brand" href="#home"><img src="assets/p0h.png" alt="">喵喵清单</a><nav><a href="#try">在线体验</a><a href="#story">设计思路</a><a href="#gallery">产品实拍</a></nav></header>
+<main id="home">
+<section class="hero">
+<div class="intro">
+<div class="kicker"><i></i> 独立产品实践　/　macOS · Windows</div>
+<h1>桌面上住着一只<br>会陪你<span>做事的猫</span>。</h1>
+<p>临时想到的事，随手记在桌角。今天做不完，可以留给明天。等到周五，再看看这一周做成了多少件小事。</p>
+<div class="pick"><b>选一位桌面伙伴</b><small id="who"></small></div>
+<div id="pets" aria-label="桌面伙伴"></div>
+<div class="hint">试试看，把「整理分享提纲」加入明天，再勾掉今天这条。切到明天，看看发生了什么。</div>
+</div>
+<div class="stage" id="try">
+<div class="widget">
+<button id="mascot" aria-label="和桌面伙伴互动"><img id="face" src="assets/p0.png" alt=""></button>
+<div class="top"><strong>喵喵清单</strong><div class="tabs"><button id="today">今天</button><button id="tomorrow">明天</button></div></div>
+<div id="tasks"></div>
+<form id="add"><select id="group" aria-label="选择待办模块"><option value="0">最重要</option><option value="1">接下来</option><option value="2">有空再做</option></select><input id="title" autocomplete="off" maxlength="60" aria-label="待办内容" placeholder="记一件小事…" required><button aria-label="添加待办">↑</button></form>
+</div>
+<div class="bottom"><span id="feedback" role="status">在线演示 · 刷新后恢复示例</span><button id="reset">↺ 重置</button></div>
+</div>
+</section>
+<section class="story" id="story">
+<div class="kicker">01　/　设计思路</div><h2>把清单放在手边，也把桌面还给用户。</h2>
+<p>写论文、准备汇报时，新任务常常来自一句聊天消息。我想让人能在手头的工作里快速记下它，找得到昨天没做完的事，也能在周末说清自己做了什么。</p>
+<div class="cards">
+<article><figure><img loading="lazy" src="assets/capture.png" alt="快速记录窗口把三行文本拆分为三条待办"></figure><h3>被打断时，少切一次窗口</h3><p>Mac 快捷记录能拆分多行文字，识别日期和提醒。确认前可以预览，识别错了也有机会修改。</p></article>
+<article><figure><img loading="lazy" src="assets/overnight.png" alt="用户逐条选择昨日任务，移到今天"></figure><h3>过了午夜，事情还在</h3><p>昨日未完成的事项由用户挑选顺延。提前加入明天的任务如果今天做完了，明天未完成的副本会自动撤回。</p></article>
+<article><figure><img loading="lazy" src="assets/card.png" alt="隐藏事项明细的周成就卡"></figure><h3>给自己和同事看不同的总结</h3><p>工作报告列出完成事项和专注用时。分享成就卡时，可以只保留数量和趋势，隐去私人待办。</p></article>
+</div>
+</section>
+<section class="story" id="gallery"><div class="kicker">02　/　桌面应用实拍</div><h2>从第一条待办，到第一份周报。</h2>
+<p>下方为桌面应用的示例数据。点击图片查看大图。</p>
+<div class="shots"><a href="assets/desktop.png"><img loading="lazy" src="assets/desktop.png" alt="Mac 主清单">Mac · 任务分组</a><a href="assets/windows.png"><img loading="lazy" src="assets/windows.png" alt="Windows 桌面应用内嵌界面">Windows · 内测界面</a><a href="assets/tutorial.png"><img loading="lazy" src="assets/tutorial.png" alt="可交互的新手练习">Mac · 互动引导</a><a href="assets/week.png"><img loading="lazy" src="assets/week.png" alt="周报专注时长">Mac · 工作报告</a></div>
+</section>
+<footer><p>喵喵清单　/　个人产品作品集</p><p>Mac 2.6.1　·　Windows 0.2.1 内测中<br>本页是独立交互示例。输入仅在本页临时保留，请使用示例内容。</p><a href="#home">返回顶部 ↑</a></footer>
+</main></body></html>
