@@ -39,18 +39,38 @@
 <article>
 <div class="platform"><img src="assets/p0h.png" alt=""><h3>Mac <small data-version="mac">2.6.2</small></h3></div>
 <p>Apple 芯片（M 系列） · macOS 14 及以上</p>
+<div class="install-actions">
 <a id="mac-download" class="cta" href="https://github.com/ZhangJinyi-jenny/mimi-checklist/releases/download/mac-2.6.2-win-0.2.2/MimiChecklist-macOS-arm64.dmg">下载 Mac 版 <span>DMG ↓</span></a>
-<p>双击打开磁盘映像，把「喵喵清单」拖进「应用程序」，推出安装盘后再打开清单。</p>
-<strong>尚未经 Apple 公证，系统可能阻止打开。</strong>
+<a class="guide-link" href="assets/mac-install.png" data-platform="Mac" aria-label="查看 Mac 新手安装图解" aria-haspopup="dialog">
+<svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M12 6Q7.5 3 2 5v14q5.5-2 10 1 4.5-3 10-1V5q-5.5-2-10 1Zm0 0v14"/></svg>
+新手安装图解</a>
+</div>
+<p>打开下载好的 DMG，把「喵喵清单」拖进「应用程序」。复制完成后，推出安装盘，再从「应用程序」打开。</p>
 </article>
 <article>
 <div class="platform"><img src="assets/p4h.png" alt=""><h3>Windows <small data-version="win">0.2.2</small></h3></div>
 <p>Windows 10 / 11 · x64 电脑</p>
+<div class="install-actions">
 <a id="win-download" class="cta" href="https://github.com/ZhangJinyi-jenny/mimi-checklist/releases/download/mac-2.6.2-win-0.2.2/MimiChecklist-Windows-x64.zip">下载 Windows 版 <span>ZIP ↓</span></a>
-<p>右键选择「全部提取」，在解压后的 Mimi-Windows 文件夹里双击「喵喵清单.exe」。需要 .NET Framework 4.8 和 WebView2。</p>
-<strong>尚未签名，仍待 Windows 真机验证。</strong>
+<a class="guide-link" href="assets/windows-install.png" data-platform="Windows" aria-label="查看 Windows 新手安装图解" aria-haspopup="dialog">
+<svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M12 6Q7.5 3 2 5v14q5.5-2 10 1 4.5-3 10-1V5q-5.5-2-10 1Zm0 0v14"/></svg>
+新手安装图解</a>
+</div>
+<p>右键点 ZIP，选「全部提取」。打开解压后的 Mimi-Windows 文件夹，双击「喵喵清单.exe」。需要 .NET Framework 4.8 和 WebView2。</p>
 </article>
 </div>
+<dialog id="guide-reader" aria-labelledby="guide-heading">
+<div class="guide-bar">
+<h3 id="guide-heading"></h3>
+<button type="button" id="guide-zoom" aria-pressed="false">放大</button>
+<a id="guide-save" download>保存长图</a>
+<button type="button" id="guide-close" aria-label="关闭图解" autofocus>×</button>
+</div>
+<div class="guide-scroll" tabindex="0" aria-label="向下滚动查看全部步骤">
+<p id="guide-note" role="status">图解加载中…</p>
+<img id="guide-image" alt="">
+</div>
+</dialog>
 <p class="safe">若系统提示风险或阻止打开，请停止安装，保留安全保护。也可以先<a href="#try">体验网页版</a>。</p>
 <div class="links"><a href="https://github.com/ZhangJinyi-jenny/mimi-checklist/releases" target="_blank" rel="noopener">版本记录与校验文件 ↗</a><a href="https://github.com/ZhangJinyi-jenny/mimi-checklist" target="_blank" rel="noopener">GitHub · 网页演示源码 ↗</a></div>
 </section>

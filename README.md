@@ -23,8 +23,8 @@
 [所有版本](https://github.com/ZhangJinyi-jenny/mimi-checklist/releases) · [SHA-256 校验文件](https://github.com/ZhangJinyi-jenny/mimi-checklist/releases/download/mac-2.6.2-win-0.2.2/SHA256SUMS.txt) · [安装说明](https://zhangjinyi-jenny.github.io/mimi-checklist/#download)
 <!-- /downloads -->
 
-- **Mac**　打开 DMG，把喵喵清单拖入「应用程序」。测试版未经 Apple 公证。
-- **Windows**　右键 ZIP 选择「全部提取」，打开 Mimi-Windows 文件夹里的「喵喵清单.exe」。需要 .NET Framework 4.8 和 WebView2。测试版未签名，仍待 Windows 真机验证。
+- **Mac**　[新手安装图解（可保存）](assets/mac-install.png)　打开 DMG，把喵喵清单拖入「应用程序」。测试版未经 Apple 公证。
+- **Windows**　[新手安装图解（可保存）](assets/windows-install.png)　右键 ZIP 选择「全部提取」，打开 Mimi-Windows 文件夹里的「喵喵清单.exe」。需要 .NET Framework 4.8 和 WebView2。测试版未签名，仍待 Windows 真机验证。
 
 更新前请备份。系统拦截时请停止安装，保留安全保护。GitHub 的 Source code 压缩包只包含网页演示。安装桌面应用请使用上面的 DMG 或 ZIP 链接。
 

@@ -36,7 +36,6 @@ form{margin-top:18px;border:1.5px solid #efbeb6;background:#fff0e8;padding:5px 6
 .systems .cta span{font-size:12px;letter-spacing:1px}
 .systems article+article .cta{background:#426448;box-shadow:0 3px 0 #28422f}
 .systems article+article .cta:hover{background:#36513b}
-.systems strong{font-size:14px;margin-top:auto;padding-top:10px}
 .safe,.links{font-size:14px}
 .links{margin-top:14px;gap:12px 28px}
 .safe a,.links a{font-weight:700;text-decoration:underline;text-underline-offset:4px;color:var(--rose)}
@@ -49,3 +48,24 @@ form{margin-top:18px;border:1.5px solid #efbeb6;background:#fff0e8;padding:5px 6
 #feedback-info details img{display:block;width:100%;height:auto}
 #feedback-info details p{margin:0;line-height:1.8}
 @media(max-width:640px){#feedback-info details div{display:block}#feedback-info details a{display:block;width:100%;margin-bottom:18px}}
+
+/* Platform-specific illustrated setup guides. */
+.install-actions{display:flex;align-items:center;flex-wrap:wrap;gap:12px;margin:20px 0;width:100%}
+.install-actions .cta{margin:0;gap:12px}
+.guide-link{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:8px 16px;border:1px solid #d9a5a5;border-radius:15px;background:#fffaf6;color:#943649;font-size:15px;font-weight:700}
+.systems article+article .guide-link{color:#375b3e;border-color:#a8bda4;background:#fcfff8}
+.guide-link:hover,.systems article+article .guide-link:hover{background:white;border-color:currentColor}
+#guide-reader{color:var(--ink);max-width:none;width:min(680px,96vw);max-height:94vh;max-height:94dvh;padding:0;overflow:hidden;border:0;border-radius:22px;background:#fff3f7;box-shadow:0 16px 66px #382c3040}
+#guide-reader::backdrop{background:rgba(45,30,36,.58)}
+html:has(#guide-reader[open]){overflow:hidden}
+.guide-bar{display:flex;align-items:center;gap:16px;background:white;border-bottom:1px solid #efd7d9;padding:10px 16px}
+.guide-bar h3{margin:0 auto 0 0;font-size:18px}
+.guide-bar button,.guide-bar a{font-size:14px;color:var(--rose);font-weight:700;display:grid;place-items:center;min-height:38px}
+.guide-bar button:hover,.guide-bar a:hover{text-decoration:underline}
+#guide-close{font-size:26px;line-height:1;width:38px;border-radius:50%;background:#ffe8e8;text-decoration:none}
+.guide-scroll{overflow:auto;overscroll-behavior:contain;max-height:calc(94vh - 64px);max-height:calc(94dvh - 64px);min-height:140px}
+.guide-scroll img{display:block;width:100%;max-width:none}
+.guide-scroll.enlarged img{width:max(155%,600px)}
+#guide-note{padding:28px;text-align:center;font-size:15px}
+@media(max-width:975px) and (min-width:741px),(max-width:480px){.install-actions>*{width:100%}}
+@media(max-width:520px){.guide-bar{gap:10px;padding:9px 10px}.guide-bar h3{font-size:14px}.guide-bar button,.guide-bar a{font-size:13px}#guide-close{width:32px;min-height:32px}#guide-reader{width:100vw;border-radius:14px}}

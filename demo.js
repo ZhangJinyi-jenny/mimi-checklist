@@ -156,3 +156,49 @@ if (location.origin === 'https://zhangjinyi-jenny.github.io' &&
   document.addEventListener('visibilitychange', countView);
   countView();
 }
+
+// A plain image link still works if the browser does not support dialogs.
+const reader = byId('guide-reader');
+if (reader && typeof reader.showModal === 'function') {
+  const pane = reader.querySelector('.guide-scroll');
+  const guide = byId('guide-image'), zoom = byId('guide-zoom');
+  const note = byId('guide-note'), save = byId('guide-save');
+  function setZoom(large) {
+    const fraction = pane.scrollTop / (pane.scrollHeight || 1);
+    pane.classList.toggle('enlarged', large);
+    zoom.textContent = large ? '还原' : '放大';
+    zoom.setAttribute('aria-pressed', String(large));
+    pane.scrollTop = pane.scrollHeight * fraction;
+    pane.scrollLeft = 0;
+  }
+  zoom.onclick = () => setZoom(!pane.classList.contains('enlarged'));
+  byId('guide-close').onclick = () => reader.close();
+  reader.addEventListener('click', e => {
+    if (e.target === reader) reader.close();
+  });
+  guide.onload = () => { note.hidden = true; zoom.disabled = false; };
+  guide.onerror = () => {
+    note.textContent = '图片未能加载，请检查网络。也可以点上方「保存长图」后查看。';
+    note.hidden = false;
+  };
+  document.querySelectorAll('.guide-link').forEach(link => {
+    link.addEventListener('click', e => {
+      if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+      e.preventDefault();
+      const platform = link.dataset.platform;
+      byId('guide-heading').textContent = platform + ' 安装图解';
+      guide.alt = platform === 'Mac'
+        ? '下载 DMG，在访达中打开，拖入应用程序，推出安装盘，再打开清单跟随引导添加待办。'
+        : '下载 ZIP，全部提取后打开 Mimi-Windows 文件夹并双击喵喵清单，输入待办后按回车。';
+      save.href = link.href;
+      save.download = '喵喵清单-' + platform + '-新手安装图解.png';
+      note.textContent = '图解加载中…';
+      note.hidden = false;
+      zoom.disabled = true;
+      guide.src = link.href;
+      reader.showModal();
+      setZoom(false);
+      pane.scrollTop = 0;
+    });
+  });
+}
