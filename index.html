@@ -6,13 +6,17 @@
 <title>喵喵清单 · 桌面待办设计与交互体验</title>
 <link rel="icon" href="assets/p0.png"><link rel="stylesheet" href="style.css"><script defer src="demo.js"></script></head>
 <body>
-<header><a class="brand" href="#home"><img src="assets/p0h.png" alt="">喵喵清单</a><nav><a href="#try">在线体验</a><a href="#story">设计思路</a><a href="#gallery">产品实拍</a></nav></header>
+<header><a class="brand" href="#home"><img src="assets/p0h.png" alt="">喵喵清单</a><nav><a href="#try">在线体验</a><a href="#story">设计思路</a><a href="#gallery">产品实拍</a><a href="#download">下载</a></nav></header>
 <main id="home">
 <section class="hero">
 <div class="intro">
 <div class="kicker"><i></i> 独立产品实践　/　macOS · Windows</div>
 <h1>桌面上住着一只<br>会陪你<span>做事的猫</span>。</h1>
 <p>临时想到的事，随手记在桌角。今天做不完，可以留给明天。等到周五，再看看这一周做成了多少件小事。</p>
+<div class="actions">
+<a href="#download" class="cta">下载桌面版 <span aria-hidden="true">↓</span></a>
+<a href="https://github.com/ZhangJinyi-jenny/mimi-checklist" class="repo" target="_blank" rel="noopener">GitHub 项目 <span aria-hidden="true">↗</span></a>
+</div>
 <div class="pick"><b>选一位桌面伙伴</b><small id="who"></small></div>
 <div id="pets" aria-label="桌面伙伴"></div>
 <div class="hint">试试看，把「整理分享提纲」加入明天，再勾掉今天这条。切到明天，看看发生了什么。</div>
@@ -27,6 +31,29 @@
 <div class="bottom"><span id="feedback" role="status">在线演示 · 刷新后恢复示例</span><button id="reset">↺ 重置</button></div>
 </div>
 </section>
+<section id="download" aria-labelledby="download-title">
+<div class="kicker">桌面应用　/　公开测试版</div>
+<h2 id="download-title">把伙伴带到你的桌面</h2>
+<p>按电脑系统选择安装包。已有清单请先备份，再退出旧版。</p>
+<div class="systems">
+<article>
+<div class="platform"><img src="assets/p0h.png" alt=""><h3>Mac <small data-version="mac">2.6.1</small></h3></div>
+<p>Apple 芯片（M 系列） · macOS 14 及以上</p>
+<a id="mac-download" class="cta" href="https://github.com/ZhangJinyi-jenny/mimi-checklist/releases/download/mac-2.6.1-win-0.2.1/MimiChecklist-macOS-arm64.dmg">下载 Mac 版 <span>DMG ↓</span></a>
+<p>双击打开磁盘映像，把「喵喵清单」拖进「应用程序」，推出安装盘后再打开清单。</p>
+<strong>尚未经 Apple 公证，系统可能阻止打开。</strong>
+</article>
+<article>
+<div class="platform"><img src="assets/p4h.png" alt=""><h3>Windows <small data-version="win">0.2.1</small></h3></div>
+<p>Windows 10 / 11 · x64 电脑</p>
+<a id="win-download" class="cta" href="https://github.com/ZhangJinyi-jenny/mimi-checklist/releases/download/mac-2.6.1-win-0.2.1/MimiChecklist-Windows-x64.zip">下载 Windows 版 <span>ZIP ↓</span></a>
+<p>右键选择「全部提取」，在解压后的 Mimi-Windows 文件夹里双击「喵喵清单.exe」。需要 .NET Framework 4.8 和 WebView2。</p>
+<strong>尚未签名，仍待 Windows 真机验证。</strong>
+</article>
+</div>
+<p class="safe">若系统提示风险或阻止打开，请停止安装，保留安全保护。也可以先<a href="#try">体验网页版</a>。</p>
+<div class="links"><a href="https://github.com/ZhangJinyi-jenny/mimi-checklist/releases" target="_blank" rel="noopener">版本记录与校验文件 ↗</a><a href="https://github.com/ZhangJinyi-jenny/mimi-checklist" target="_blank" rel="noopener">GitHub · 网页演示源码 ↗</a></div>
+</section>
 <section class="story" id="story">
 <div class="kicker">01　/　设计思路</div><h2>把清单放在手边，也把桌面还给用户。</h2>
 <p>写论文、准备汇报时，新任务常常来自一句聊天消息。我想让人能在手头的工作里快速记下它，找得到昨天没做完的事，也能在周末说清自己做了什么。</p>
@@ -40,5 +67,5 @@
 <p>下方为桌面应用的示例数据。点击图片查看大图。</p>
 <div class="shots"><a href="assets/desktop.png"><img loading="lazy" src="assets/desktop.png" alt="Mac 主清单">Mac · 任务分组</a><a href="assets/windows.png"><img loading="lazy" src="assets/windows.png" alt="Windows 桌面应用内嵌界面">Windows · 内测界面</a><a href="assets/tutorial.png"><img loading="lazy" src="assets/tutorial.png" alt="可交互的新手练习">Mac · 互动引导</a><a href="assets/week.png"><img loading="lazy" src="assets/week.png" alt="周报专注时长">Mac · 工作报告</a></div>
 </section>
-<footer><p>喵喵清单　/　个人产品作品集</p><p>Mac 2.6.1　·　Windows 0.2.1 内测中<br>本页是独立交互示例。输入仅在本页临时保留，请使用示例内容。</p><a href="#home">返回顶部 ↑</a></footer>
+<footer><p>喵喵清单　/　个人产品作品集</p><p>Mac <span data-version="mac">2.6.1</span>　·　Windows <span data-version="win">0.2.1</span> 测试版<br>本页是独立交互示例。输入仅在本页临时保留，请使用示例内容。</p><a href="#home">返回顶部 ↑</a></footer>
 </main></body></html>

@@ -12,6 +12,22 @@
   <img src="assets/windows.png" width="30%" alt="Windows 内测界面">
 </p>
 
+## 下载桌面测试版
+
+<!-- downloads -->
+| 电脑系统 | 安装包 |
+| --- | --- |
+| macOS 14 及以上 · Apple 芯片 | [下载 Mac 版 2.6.1（DMG）](https://github.com/ZhangJinyi-jenny/mimi-checklist/releases/download/mac-2.6.1-win-0.2.1/MimiChecklist-macOS-arm64.dmg) |
+| Windows 10 / 11 · x64 | [下载 Windows 版 0.2.1（ZIP）](https://github.com/ZhangJinyi-jenny/mimi-checklist/releases/download/mac-2.6.1-win-0.2.1/MimiChecklist-Windows-x64.zip) |
+
+[所有版本](https://github.com/ZhangJinyi-jenny/mimi-checklist/releases) · [SHA-256 校验文件](https://github.com/ZhangJinyi-jenny/mimi-checklist/releases/download/mac-2.6.1-win-0.2.1/SHA256SUMS.txt) · [安装说明](https://zhangjinyi-jenny.github.io/mimi-checklist/#download)
+<!-- /downloads -->
+
+- **Mac**　打开 DMG，把喵喵清单拖入「应用程序」。测试版未经 Apple 公证。
+- **Windows**　右键 ZIP 选择「全部提取」，打开 Mimi-Windows 文件夹里的「喵喵清单.exe」。需要 .NET Framework 4.8 和 WebView2。测试版未签名，仍待 Windows 真机验证。
+
+更新前请备份。系统拦截时请停止安装，保留安全保护。GitHub 的 Source code 压缩包只包含网页演示。安装桌面应用请使用上面的 DMG 或 ZIP 链接。
+
 ## 从一个很具体的问题开始
 
 做研究和准备汇报时，临时任务经常夹在聊天里。我想在手头的窗口旁边就能记上一笔。最初我只做了一张能收起的桌面清单，真正用起来后发现，更容易漏掉的是昨天没做完、今天又看不到的那件事。
@@ -43,4 +59,4 @@
 - **Windows 0.2.1**　C# / WinForms / WebView2，已完成内测构建和界面模拟测试，仍待真机验证。
 - **网页演示**　使用独立的 HTML、CSS 和 JavaScript 模拟核心交互。刷新即重置，无需登录。所有截图使用示例数据。
 
-仓库仅展示产品设计和交互示例。桌面客户端源码、用户记录、后台工具及安装包均未公开。项目代码与原创角色素材保留所有权利。
+本仓库公开产品设计和网页演示源码，桌面测试版通过 [GitHub Releases](https://github.com/ZhangJinyi-jenny/mimi-checklist/releases) 提供下载。桌面客户端源码、用户记录和后台工具不公开。项目代码与原创角色素材保留所有权利。
